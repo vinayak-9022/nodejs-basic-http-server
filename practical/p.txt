@@ -1,0 +1,8 @@
+Create a http server using only nodejs core modules no express no npm packages the server 
+must run on port 3000 and support the following routes:
+
+GET/updateUser append a new visitor entry with the current time stamp to visitor.log
+GET/savelog read and return the full content of visitors.log
+post/backup copy the contents of visitor.log into a new file called backup.log
+GET/ clearlog clear the content of visitor.log
+GET/serverinfo return system information in json format
